@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am from CSE Student from karntaka,India.
+I am from Passionate CSE Student from karntaka , India.
 
 
 ## 🌐 Socials:
